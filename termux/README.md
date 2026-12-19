@@ -1,3 +1,5 @@
-# Termux — Buscador de ordenadores
-
-Lanzador Termux/Linux: `bash termux/busq-orden-7000.sh --install|--list|--run 1`. Detecta programas Python/Shell/Java del repo (ver PLATAFORMAS.md).
+# Versión Termux de busq_orden_7000
+```bash
+chmod +x busq_orden_7000.sh
+./termux/busq_orden_7000.sh.sh <comando> [args...]
+```
